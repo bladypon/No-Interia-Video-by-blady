@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Interia.pl - Ukrywanie wideo</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      width: 260px;
+      margin: 0;
+      padding: 16px;
+      background: #ffffff;
+      color: #1f2937;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .header img {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0;
+      color: #111827;
+    }
+    p {
+      font-size: 12px;
+      line-height: 1.45;
+      margin: 0 0 14px 0;
+      color: #4b5563;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #f3f4f6;
+    }
+    .status {
+      font-size: 13px;
+      font-weight: 600;
+    }
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon48.png" alt="Ikona rozszerzenia">
+    <h1>Interia.pl – Blokada wideo</h1>
+  </div>
+  <p>Automatycznie wycisza i ukrywa wyskakujące okienko wideo w prawym dolnym rogu na wszystkich podstronach interia.pl.</p>
+  <label class="row">
+    <span class="status" id="statusText">Włączone</span>
+    <input type="checkbox" id="toggleEnabled" checked>
+  </label>
+  <script src="popup.js"></script>
+</body>
+</html>
