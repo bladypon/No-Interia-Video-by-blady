@@ -1,6 +1,0 @@
-{
-  "name": "Naprawa rozszerzenia Chrome — no interia video by blady",
-  "description": "Diagnoza błędu manifestu Chrome oraz generator gotowej paczki ZIP rozszerzenia no interia video by blady z poprawną strukturą folderu icons/.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
