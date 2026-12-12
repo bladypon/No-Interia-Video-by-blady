@@ -7,6 +7,9 @@ Wtyczka do przeglądarki Google Chrome (oraz Brave, Edge, Opera), która całkow
 * Usuwa pływające odtwarzacze (tzw. sticky/floating video) zasłaniające tekst podczas przewijania.
 * Działa lekko w tle bez spowalniania przeglądarki.
 
+ <img width="362" height="217" alt="image" src="https://github.com/user-attachments/assets/6e6a5227-3cca-4014-bf01-b989628941c9" />
+
+
 ## Jak zainstalować wtyczkę w Chrome?
 1. Pobierz repozytorium (zielony przycisk **Code** -> **Download ZIP**) lub pobierz gotową paczkę z zakładki **Releases** i rozpakuj folder na dysku.
 2. Otwórz w przeglądarce adres: `chrome://extensions/`
